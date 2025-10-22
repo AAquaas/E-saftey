@@ -1,0 +1,239 @@
+ {% extends "base.html" %}
+
+{% block content %}
+<h1>Quiz</h1>
+
+<table>
+
+  <tr>
+    <td>Q1 - What is malware? </td>
+    <td><p id = "Q1"></p>
+    </td>
+
+  </tr>
+  <tr>
+    <td>     <ul>
+        <li id = "Q1_A1">A program that installs and runs on a computer without the user's knowledge</li>
+        <li id = "Q1_A2">Hardware that controls a computer without the user's knowledge</li>
+        <li id = "Q1_A3">Faulty software</li>
+    </ul></td>
+
+  </tr>
+
+    <tr>
+    <td>Q2 - What is a virus? </td>
+    <td><p id = "Q2"></p>
+    </td>
+
+  </tr>
+  <tr>
+    <td>     <ul>
+        <li id = "Q2_A1">A program that makes the user feel unwell</li>
+        <li id = "Q2_A2">A program which replicates itself and spreads to other computers via attachments</li>
+        <li id = "Q2_A3">A program that stops a computer from working</li>
+    </ul></td>
+
+
+
+  </tr>
+
+    </tr>
+
+    <tr>
+    <td>Q3 - What is spyware?</td>
+    <td><p id = "Q3"></p>
+    </td>
+
+  </tr>
+  <tr>
+    <td>     <ul>
+        <li id = "Q3_A1">A program which replicates itself and spreads to other computers via attachments</li>
+        <li id = "Q3_A2">Hardware that controls a computer without the user's knowledge</li>
+        <li id = "Q3_A3">A program which monitors computer activity in an attempt to steal passwords or financial information</li>
+    </ul></td>
+
+  </tr>
+
+    </tr>
+
+  </tr>
+
+    </tr>
+
+    <tr>
+    <td>Q4 - What should be used to remove malware from a computer?</td>
+    <td><p id = "Q4"></p>
+    </td>
+
+  </tr>
+  <tr>
+    <td>     <ul>
+        <li id = "q4_A1">Anti-virus software</li>
+        <li id = "q4_A2">A firewall</li>
+        <li id = "q4_A3">A filter</li>
+    </ul></td>
+
+  </tr>
+
+    </tr>
+
+  </tr>
+
+    </tr>
+
+    <tr>
+    <td>Q5 - What is phishing?</td>
+    <td><p id = "Q5"></p>
+    </td>
+
+  </tr>
+  <tr>
+    <td>     <ul>
+        <li id = "Q5_A1">Sending a program which replicates itself and spreads to other computers via attachments</li>
+        <li id = "Q5_A2">Sending an email designed to trick the recipient into giving away personal information</li>
+        <li id = "Q5_A3">Controlling a computer without the user's knowledge</li>
+    </ul></td>
+
+
+
+  </tr>
+
+    </tr>
+
+  </tr>
+
+    </tr>
+
+    <tr>
+    <td>Q6 - What is a troll?</td>
+    <td><p id = "Q6"></p>
+    </td>
+
+  </tr>
+  <tr>
+    <td>     <ul>
+        <li id = "Q6_A1">A person who leaves distasteful messages on someone's social media account</li>
+        <li id = "Q6_A2">Someone who sends a virus</li>
+        <li id = "Q6_A3">Someone who spies on a computer</li>
+    </ul></td>
+
+
+
+  </tr>
+
+    </tr>
+
+  </tr>
+
+    </tr>
+
+    <tr>
+    <td>Q7 - What is used to prevent unauthorised communications from a computer?</td>
+    <td><p id = "Q7"></p>
+    </td>
+
+  </tr>
+  <tr>
+    <td>     <ul>
+        <li id = "Q7_A1">Anti-virus software</li>
+        <li id = "Q7_A2">A filter</li>
+        <li id = "Q7_A3">A firewall</li>
+    </ul></td>
+
+
+
+  </tr>
+
+      <tr>
+    <td>Q8 - Which of the following is a simple way to stay safe online?</td>
+    <td><p id = "Q8"></p>
+    </td>
+
+  </tr>
+  <tr>
+    <td>     <ul>
+        <li id = "Q8_A1">Don't connect the computer to the internet</li>
+        <li id = "Q8_A2">Don't give out personal information</li>
+        <li id = "Q8_A3">Don't leave the computer on overnight</li>
+    </ul></td>
+
+
+
+  </tr>
+
+    </tr>
+
+  </tr>
+
+    </tr>
+
+    <tr>
+    <td>Q9 - Which of the following helps to safeguard against phishing?</td>
+    <td><p id = "Q9"></p>
+    </td>
+
+  </tr>
+  <tr>
+    <td>     <ul>
+        <li id = "Q9_A1">A firewall</li>
+        <li id = "Q9_A2">Not following links from an email</li>
+        <li id = "Q9_A3">Anti-virus software</li>
+    </ul></td>
+
+    <tr>
+    <td>Q10 - Which of the following is a way to help keep a computer free of malware?</td>
+    <td><p id = "Q10"></p>
+    </td>
+
+  </tr>
+  <tr>
+    <td>     <ul>
+        <li id = "Q10_A1">A firewall</li>
+        <li id = "Q10_A2">A filter</li>
+        <li id = "Q10_A3">Not opening emails from unknown or unfamiliar sources</li>
+    </ul></td>
+
+
+  </tr>
+
+
+
+  </tr>
+
+
+
+  </tr>
+</table>
+
+<script>
+  // Get feedback paragraph
+  const Q1 = document.getElementById("Q1");
+  const Q2 = document.getElementById("Q2");
+  const Q3 = document.getElementById("Q3");
+  const Q4 = document.getElementById("Q4");
+  const Q5 = document.getElementById("Q5");
+  const Q6 = document.getElementById("Q6");
+  const Q7 = document.getElementById("Q7");
+  const Q8 = document.getElementById("Q8");
+  const Q9 = document.getElementById("Q9");
+  const Q10 = document.getElementById("Q10");
+
+  document.getElementById("Q1_A1").addEventListener("click", function() {
+      Q1.textContent = "Correct!";
+      Q1.style.color = "green";
+  });
+
+  document.getElementById("Q1_A2").addEventListener("click", function() {
+      Q1.textContent = "Wrong Try again!";
+      Q1.style.color = "red";
+  });
+
+  document.getElementById("Q1_A3").addEventListener("click", function() {
+      Q1.textContent = "Wrong Try again!";
+      Q1.style.color = "red";
+  });
+
+
+
+</script>
+{% endblock %}

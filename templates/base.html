@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{subtitle}}</title>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+ <nav>
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="{{ url_for('quiz') }}">Quiz</a>
+        <a href="{{ url_for('tips') }}">Tips & Tricks</a>
+
+    </nav>
+
+{% block content %}
+
+{% endblock %}
+
+
+</body>
+</html>
